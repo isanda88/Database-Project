@@ -1,0 +1,76 @@
+body{ margin:0px; 
+    padding:0px; 
+    background-image:url(images/cainee.jpg); 
+    background-repeat:repeat; background-attachment:fixed;
+    background-color:#000;}
+    
+a{
+  color:#070e6b;
+  text-decoration:none;
+  font-weight:bold;
+  font-size:16px;
+}
+a:hover{
+  color:#FFF;
+  text-decoration:underline;
+  font-weight:bold;
+  font-size:16px;
+}
+
+#container{ width:800px; background-color:#185aa0;}
+#background{background-image:url(images/background.jpg); background-repeat:no-repeat; width:800px; height:270px;}
+#continut{ width:800px; font-family:"Times New Roman", cursive;
+         font-size:14px; margin:0px; padding:0px; text-align:left; color:#BBB;}
+
+ul.menu {
+list-style-type:none;
+width:auto;
+position:relative;
+display:block;
+height:33px;
+font-size:.6em;
+background:url(images/cainee.jpg) repeat-x top left;
+font-family:Verdana,Helvetica,Arial,sans-serif;
+border:1px solid #753b3b;
+margin:0;
+padding:0;
+}
+
+ul.menu li {
+display:block;
+float:left;
+margin:0;
+padding:0;
+}
+
+ul.menu li a {
+float:left;
+color:#A79787;
+text-decoration:none;
+height:24px;
+padding:9px 15px 0;
+}
+
+ul.menu li a:hover,.current {
+color:#fff;
+background:url(images/cainee.jpg) repeat-x top left;
+}
+
+ul.menu .current a {
+color:#fff;
+font-weight:700;
+}
+
+
+
+ul.menu.red{
+background-color:#003996f6;
+}
+ul.menu.red li a:hover, .menu.red li.current {
+background-color:#30a7de;
+}
+h3{
+  color:#055882;
+}
+
+
